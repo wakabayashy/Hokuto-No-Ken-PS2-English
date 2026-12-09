@@ -29,3 +29,11 @@ The objective is to make the Japanese PS2 version accessible to English-speaking
 ## Disclaimer
 
 This is an unofficial fan localization project and is not affiliated with SEGA, Arc System Works or the original rights holders. No original game ISO or copyrighted game files are distributed. Please use your own legally obtained copy.
+
+## First Look - December 2026
+
+<!-- december-2026-preview -->
+
+![English title screen - work in progress](screenshots/07_Hokuto_no_Ken.png)
+
+*English title screen - work in progress*
