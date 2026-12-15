@@ -20,7 +20,7 @@ The objective is to make the Japanese PS2 version accessible to English-speaking
 
 - [All my translation projects](https://github.com/wakabayashy/wakabayashy)
 - [RetroGameTalk project overview](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)
-- **Discord:** https://discord.gg/qf33SZmpn
+- **Discord:** https://discord.gg/BF7cZzXt3U
 
 ## Credits
 
