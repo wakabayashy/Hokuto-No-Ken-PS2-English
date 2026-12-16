@@ -1,20 +1,26 @@
 # Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2 English Localization
 
-> **Status: English localization project — early development.**
+> **Status: Private Beta Testing — access on request.**
 
-A new English localization project for the Japanese PlayStation 2 version of **Hokuto no Ken (Fist of the North Star)**, the 2D fighting game developed by Arc System Works and published by SEGA in 2007.
+An English localization project for the Japanese PlayStation 2 version of **Hokuto no Ken (Fist of the North Star)**, the 2D fighting game developed by Arc System Works and published by SEGA in 2007.
 
 ## Project Objective
 
-The objective is to make the Japanese PS2 version accessible to English-speaking players. Work is at an early stage; the scope of text and graphical localization and the technical integration requirements will be assessed as development progresses.
+The objective is to make the Japanese PS2 version accessible to English-speaking players. Beta 1 (R50) is ready for private testing.
 
 ## Current Status
 
 - **Platform:** PlayStation 2 (Japanese version)
 - **Project:** English localization
-- **Development:** Early stage
-- **Beta testing:** Not started
+- **Development:** Beta 1 (R50)
+- **Beta testing:** Private Beta Testing — access on request
 - **Public release:** Not announced
+
+## Beta 1 (R50)
+
+The cumulative patch includes R26 and R50 narrator subtitles, with timing validated by the project maintainer. The Windows installer requires Python 3, a clean Japanese ISO (SLPM-66660) and approximately 4.7 GB of free storage. Extract the archive and run `PATCH_BETA1.bat`. The installer creates a separate English ISO and leaves the original untouched. No previous patch or save state is required.
+
+Please report crashes, untranslated text, clipping, incorrect names and subtitle timing. Include the mode, character or stage and reproduction steps. Access is available on request through Discord.
 
 ## Community and Project Links
 
